@@ -22,8 +22,8 @@ This repository is the grant-level Open Educational Resources (OER) portal for a
 
 ## Faculty Team
 - Md Abdullah Al Hafiz Khan, PhD — Kennesaw State University
-- Sahidul Islam, PhD — Kennesaw State University
-- Kazi Aminul Islam, PhD — Kennesaw State University
+- Sahidul Islam, PhD — Kennesaw State University; overall ALG project faculty team
+- Kazi Aminul Islam, PhD — Kennesaw State University; Machine Learning OER development
 
 ## Site Structure
 - `index.html` — grant-level project homepage
