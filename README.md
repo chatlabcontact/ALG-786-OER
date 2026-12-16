@@ -45,3 +45,20 @@ Official website: https://affordablelearninggeorgia.org/
 
 ## ALG Acknowledgment
 These materials were developed as part of an Affordable Learning Georgia initiative supporting affordable and inclusive transformation of Machine Learning and Deep Learning courses for the MSAI program at Kennesaw State University.
+
+
+## Deliverables and Evidence
+
+### Neural Networks and Deep Learning
+- Course OER site: https://chatlabcontact.github.io/DL-786/
+- Interactive syllabus: https://chatlabcontact.github.io/DL-786/syllabus/interactive_syllabus.html
+- Mini Hands-On Exercise practice hub: https://chatlabcontact.github.io/DL-786/projects/mhe-practice/
+- Repository with slides, notebooks, exercises, tutorials, and source files: https://github.com/chatlabcontact/DL-786
+
+### Machine Learning
+- Course OER site: https://chatlabcontact.github.io/ML-786/
+- Repository with lecture slides, hands-on activities, Colab/OER links, and source files: https://github.com/chatlabcontact/ML-786
+- Accessibility statement: https://github.com/chatlabcontact/ML-786/blob/main/ACCESSIBILITY.md
+- Licensing and reuse guidance: https://github.com/chatlabcontact/ML-786/blob/main/LICENSE.md
+
+The grant portal serves as the shared project overview and navigation layer, while the two course repositories are the authoritative locations for instructional deliverables.
