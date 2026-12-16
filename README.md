@@ -34,3 +34,12 @@ This repository is the grant-level Open Educational Resources (OER) portal for a
 
 ## Project Organization
 The grant portal provides project-level context and navigation. Detailed instructional materials remain in the individual course sites rather than being duplicated here.
+
+
+## About Affordable Learning Georgia
+Affordable Learning Georgia (ALG) supports University System of Georgia faculty and professional staff in adopting, adapting, and creating affordable and open educational resources to promote student success and reduce course-material costs.
+
+Official website: https://affordablelearninggeorgia.org/
+
+## ALG Acknowledgment
+These materials were developed as part of an Affordable Learning Georgia initiative supporting affordable and inclusive transformation of Machine Learning and Deep Learning courses for the MSAI program at Kennesaw State University.
