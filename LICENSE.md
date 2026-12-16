@@ -13,3 +13,12 @@ When reuse is permitted, retain the attribution required by the applicable cours
 
 ## Note
 This file is a portal-level reuse note. It does not override the license attached to any linked course material.
+
+
+## Affordable Learning Georgia
+Affordable Learning Georgia provides guidance on open licensing and notes that materials on the ALG website are generally licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), except photos, banner images, or materials otherwise indicated.
+
+Official ALG licensing guidance:
+https://affordablelearninggeorgia.org/resources/create/open-licensing-copyright/
+
+This statement describes licensing on the ALG website and does not automatically assign CC BY 4.0 to every resource linked from this project portal. Individual course resources should follow the license stated at their source.
