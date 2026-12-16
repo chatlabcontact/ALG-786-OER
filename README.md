@@ -10,8 +10,9 @@ This repository is the grant-level Open Educational Resources (OER) portal for a
 - GitHub repository: https://github.com/chatlabcontact/DL-786
 
 ### Machine Learning
-- Course manager: https://sahidulislam.com/ALG_deliverable.github.io/
-- Resource folder: https://drive.google.com/drive/folders/1qTfYEBWGQaFbApYzTtWuhMA2qErAX67D
+- Course site: https://chatlabcontact.github.io/ML-786/
+- GitHub repository: https://github.com/chatlabcontact/ML-786
+- Source/resource folder: https://drive.google.com/drive/folders/1qTfYEBWGQaFbApYzTtWuhMA2qErAX67D
 
 ## Project Goals
 - Reduce student course-material costs.
@@ -21,9 +22,11 @@ This repository is the grant-level Open Educational Resources (OER) portal for a
 - Enable future instructors to adopt and adapt the materials.
 
 ## Faculty Team
-- Md Abdullah Al Hafiz Khan, PhD — Kennesaw State University
-- Sahidul Islam, PhD — Kennesaw State University; overall ALG project faculty team
-- Kazi Aminul Islam, PhD — Kennesaw State University; Machine Learning OER development
+All three faculty members are part of the Affordable Learning Georgia project team.
+
+- **Md Abdullah Al Hafiz Khan, PhD** — Project Lead; Neural Networks and Deep Learning OER development
+- **Kazi Aminul Islam, PhD** — Machine Learning OER development and organization
+- **Sahidul Islam, PhD** — Project collaboration; hands-on material preparation and organization; final report preparation
 
 ## Site Structure
 - `index.html` — grant-level project homepage
@@ -34,7 +37,6 @@ This repository is the grant-level Open Educational Resources (OER) portal for a
 
 ## Project Organization
 The grant portal provides project-level context and navigation. Detailed instructional materials remain in the individual course sites rather than being duplicated here.
-
 
 ## About Affordable Learning Georgia
 Affordable Learning Georgia (ALG) supports University System of Georgia faculty and professional staff in adopting, adapting, and creating affordable and open educational resources to promote student success and reduce course-material costs.
